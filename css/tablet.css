@@ -1,0 +1,70 @@
+.hero-title {
+    font-size: 2.8rem;
+}
+
+.section-header h2 {
+    font-size: 2.2rem;
+}
+
+
+.hero {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: center;
+}
+
+.hero-buttons {
+    justify-content: center;
+}
+
+.hero-image {
+    order: -1;
+}
+
+.placeholder-image {
+    height: 300px;
+}
+
+.categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+
+.books-grid {
+    grid-template-columns: repeat(2, 1fr);
+}
+
+
+.offer-banner {
+    padding: 40px;
+}
+
+.offer-content h2 {
+    font-size: 2rem;
+}
+
+
+.footer-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+
+.nav-menu {
+    gap: 20px;
+}
+
+.nav-link {
+    font-size: 0.95rem;
+}
+
+.about-grid {
+    gap: 20px;
+}
+.about-card {
+    padding: 30px 20px;
+}
+
+.creators-grid {
+    grid-template-columns: repeat(2, 1fr);
+}

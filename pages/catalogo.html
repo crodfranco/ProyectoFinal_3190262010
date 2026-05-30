@@ -1,0 +1,532 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookVerse - Tu Librería Online</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="stylesheet" href="../css/catalogue.css" />
+    <link
+      rel="stylesheet"
+      href="../css/tablet.css"
+      media="screen and (min-width: 768px) and (max-width: 1024px)"
+    />
+    <link
+      rel="stylesheet"
+      href="../css/mobile.css"
+      media="screen and (max-width: 767px)"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ==================== HEADER / NAVEGACIÓN ==================== -->
+    <header class="header">
+      <nav class="navbar">
+        <div class="nav-container">
+          <!-- Logo -->
+          <a href="#" class="logo">
+            <i class="fas fa-book-open"></i>
+            <span>BookVerse</span>
+          </a>
+
+          <!-- MENU -->
+          <ul class="nav-menu">
+            <li><a href="../index.html" class="nav-link">Inicio</a></li>
+            <li><a href="#catalogo-completo" class="nav-link">Catálogo</a></li>
+            <li>
+              <a href="./mision_vision.html" class="nav-link"
+                >Visión y Misión</a
+              >
+            </li>
+            <li><a href="./about.html" class="nav-link">Acerca de</a></li>
+          </ul>
+
+          <!-- Iconos de usuario y carrito -->
+          <div class="nav-icons">
+            <a href="#" class="icon-link" title="Mi cuenta">
+              <i class="fas fa-user"></i>
+            </a>
+            <a href="#" class="icon-link cart-icon" title="Carrito">
+              <i class="fas fa-shopping-cart"></i>
+              <span class="cart-count">3</span>
+            </a>
+          </div>
+
+          <!-- Botón hamburguesa para móvil -->
+          <button class="hamburger" aria-label="Menú">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ==================== CATALOGUE SECTION ==================== -->
+    <section id="catalogo-completo" class="catalog">
+      <div class="section-header">
+        <h2>Catálogo Completo</h2>
+        <p>Explora nuestra colección completa de libros</p>
+        <div class="catalog-filters">
+          <button class="filter-btn active" data-filter="all">Todos</button>
+          <button class="filter-btn" data-filter="ciencia-ficcion">
+            Ciencia Ficción
+          </button>
+          <button class="filter-btn" data-filter="fantasia">Fantasía</button>
+          <button class="filter-btn" data-filter="romance">Romance</button>
+          <button class="filter-btn" data-filter="misterio">Misterio</button>
+        </div>
+        <div class="search-bar">
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Buscar por título o autor..."
+          />
+          <button class="btn btn-primary">
+            <i class="fas fa-search"></i> Buscar
+          </button>
+        </div>
+      </div>
+      <div class="catalog-grid">
+        <!-- Libro 1 -->
+        <article class="book-card" data-category="ciencia-ficcion">
+          <div class="book-image">
+            <i class="fas fa-rocket"></i>
+          </div>
+          <div class="book-info">
+            <span class="book-category">Ciencia Ficción</span>
+            <h3>Dune</h3>
+            <p class="book-author">Frank Herbert</p>
+            <div class="book-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span>(5.0)</span>
+            </div>
+            <p class="book-description">
+              En el desértico planeta Arrakis, una especia es el recurso más
+              valioso del universo.
+            </p>
+            <p class="book-price">Q 150.00</p>
+            <div class="book-actions">
+              <button class="btn btn-add-cart">
+                <i class="fas fa-cart-plus"></i> Agregar
+              </button>
+              <button class="btn-icon" title="Agregar a favoritos">
+                <i class="far fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Libro 2 -->
+        <article class="book-card" data-category="fantasia">
+          <div class="book-image">
+            <i class="fas fa-hat-wizard"></i>
+          </div>
+          <div class="book-info">
+            <span class="book-category">Fantasía</span>
+            <h3>Harry Potter y la Piedra Filosofal</h3>
+            <p class="book-author">J.K. Rowling</p>
+            <div class="book-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span>(5.0)</span>
+            </div>
+            <p class="book-description">
+              Un niño descubre que es mago y asiste a una escuela de magia y
+              hechicería.
+            </p>
+            <div class="price-container">
+              <p class="book-price old-price">Q 130.00</p>
+              <p class="book-price">Q 110.50</p>
+            </div>
+            <div class="book-actions">
+              <button class="btn btn-add-cart">
+                <i class="fas fa-cart-plus"></i> Agregar
+              </button>
+              <button class="btn-icon" title="Agregar a favoritos">
+                <i class="far fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Libro 3 -->
+        <article class="book-card" data-category="romance">
+          <div class="book-image">
+            <i class="fas fa-heart"></i>
+          </div>
+          <div class="book-info">
+            <span class="book-category">Romance</span>
+            <h3>Orgullo y Prejuicio</h3>
+            <p class="book-author">Jane Austen</p>
+            <div class="book-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span>(4.5)</span>
+            </div>
+            <p class="book-description">
+              La historia de Elizabeth Bennet y el orgulloso señor Darcy en la
+              Inglaterra del siglo XIX.
+            </p>
+            <p class="book-price">Q 95.00</p>
+            <div class="book-actions">
+              <button class="btn btn-add-cart">
+                <i class="fas fa-cart-plus"></i> Agregar
+              </button>
+              <button class="btn-icon" title="Agregar a favoritos">
+                <i class="far fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Libro 4 -->
+        <article class="book-card" data-category="misterio">
+          <div class="book-image">
+            <i class="fas fa-search"></i>
+          </div>
+          <div class="book-info">
+            <span class="book-category">Misterio</span>
+            <h3>El Código Da Vinci</h3>
+            <p class="book-author">Dan Brown</p>
+            <div class="book-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+              <span>(4.0)</span>
+            </div>
+            <p class="book-description">
+              Un simbólogo se ve envuelto en un misterio que podría sacudir los
+              cimientos del cristianismo.
+            </p>
+            <p class="book-price">Q 120.00</p>
+            <div class="book-actions">
+              <button class="btn btn-add-cart">
+                <i class="fas fa-cart-plus"></i> Agregar
+              </button>
+              <button class="btn-icon" title="Agregar a favoritos">
+                <i class="far fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Libro 5 -->
+        <article class="book-card" data-category="ciencia-ficcion">
+          <div class="book-image">
+            <i class="fas fa-robot"></i>
+          </div>
+          <div class="book-info">
+            <span class="book-category">Ciencia Ficción</span>
+            <h3>Fundación</h3>
+            <p class="book-author">Isaac Asimov</p>
+            <div class="book-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span>(4.5)</span>
+            </div>
+            <p class="book-description">
+              Un matemático predice la caída del Imperio Galáctico y crea un
+              plan para salvar la civilización.
+            </p>
+            <p class="book-price">Q 140.00</p>
+            <div class="book-actions">
+              <button class="btn btn-add-cart">
+                <i class="fas fa-cart-plus"></i> Agregar
+              </button>
+              <button class="btn-icon" title="Agregar a favoritos">
+                <i class="far fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Libro 6 -->
+        <article class="book-card" data-category="fantasia">
+          <div class="book-image">
+            <i class="fas fa-crown"></i>
+          </div>
+          <div class="book-info">
+            <span class="book-category">Fantasía</span>
+            <h3>El Señor de los Anillos</h3>
+            <p class="book-author">J.R.R. Tolkien</p>
+            <div class="book-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span>(5.0)</span>
+            </div>
+            <p class="book-description">
+              Un hobbit debe destruir un anillo de poder para salvar la Tierra
+              Media.
+            </p>
+            <p class="book-price">Q 200.00</p>
+            <div class="book-actions">
+              <button class="btn btn-add-cart">
+                <i class="fas fa-cart-plus"></i> Agregar
+              </button>
+              <button class="btn-icon" title="Agregar a favoritos">
+                <i class="far fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Libro 7 -->
+        <article class="book-card" data-category="romance">
+          <div class="book-image">
+            <i class="fas fa-kiss-wink-heart"></i>
+          </div>
+          <div class="book-info">
+            <span class="book-category">Romance</span>
+            <h3>Como agua para chocolate</h3>
+            <p class="book-author">Laura Esquivel</p>
+            <div class="book-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="far fa-star"></i>
+              <span>(4.0)</span>
+            </div>
+            <p class="book-description">
+              Una historia de amor y tradición familiar sazonada con realismo
+              mágico y recetas.
+            </p>
+            <p class="book-price">Q 85.00</p>
+            <div class="book-actions">
+              <button class="btn btn-add-cart">
+                <i class="fas fa-cart-plus"></i> Agregar
+              </button>
+              <button class="btn-icon" title="Agregar a favoritos">
+                <i class="far fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Libro 8 -->
+        <article class="book-card" data-category="misterio">
+          <div class="book-image">
+            <i class="fas fa-skull"></i>
+          </div>
+          <div class="book-info">
+            <span class="book-category">Misterio</span>
+            <h3>Asesinato en el Orient Express</h3>
+            <p class="book-author">Agatha Christie</p>
+            <div class="book-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star-half-alt"></i>
+              <span>(4.5)</span>
+            </div>
+            <p class="book-description">
+              Hércules Poirot debe resolver un asesinato en un tren de lujo en
+              medio de la nieve.
+            </p>
+            <p class="book-price">Q 100.00</p>
+            <div class="book-actions">
+              <button class="btn btn-add-cart">
+                <i class="fas fa-cart-plus"></i> Agregar
+              </button>
+              <button class="btn-icon" title="Agregar a favoritos">
+                <i class="far fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- Libro 9 -->
+        <article class="book-card" data-category="fantasia">
+          <div class="book-image">
+            <i class="fas fa-dragon"></i>
+          </div>
+          <div class="book-info">
+            <span class="book-category">Fantasía</span>
+            <h3>Juego de Tronos</h3>
+            <p class="book-author">George R.R. Martin</p>
+            <div class="book-rating">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <span>(5.0)</span>
+            </div>
+            <p class="book-description">
+              Familias nobles luchan por el Trono de Hierro en un mundo de
+              dragones y magia.
+            </p>
+            <div class="price-container">
+              <p class="book-price old-price">Q 180.00</p>
+              <p class="book-price">Q 135.00</p>
+            </div>
+            <div class="book-actions">
+              <button class="btn btn-add-cart">
+                <i class="fas fa-cart-plus"></i> Agregar
+              </button>
+              <button class="btn-icon" title="Agregar a favoritos">
+                <i class="far fa-heart"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Mensaje cuando no hay resultados -->
+      <div class="no-results" style="display: none">
+        <i class="fas fa-book-open"></i>
+        <h3>No se encontraron libros</h3>
+        <p>Intenta con otros filtros o términos de búsqueda</p>
+      </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Columna 1: Sobre la tienda -->
+        <div class="footer-column">
+          <h3><i class="fas fa-book-open"></i> BookVerse</h3>
+          <p>
+            Tu librería online de confianza. Encuentra los mejores libros al
+            mejor precio con envíos a todo el país.
+          </p>
+          <div class="footer-contact">
+            <p>
+              <i class="fas fa-map-marker-alt"></i> Guatemala City, Guatemala
+            </p>
+            <p><i class="fas fa-phone"></i> +502 5555-0123</p>
+            <p><i class="fas fa-envelope"></i> info@bookverse.com</p>
+          </div>
+        </div>
+
+        <!-- Columna 2: Enlaces rápidos -->
+        <div class="footer-column">
+          <h4>Enlaces Rápidos</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#catalogo">Catálogo</a></li>
+            <li><a href="#categorias">Categorías</a></li>
+            <li><a href="#ofertas">Ofertas</a></li>
+            <li><a href="#">Mi Cuenta</a></li>
+            <li><a href="#">Política de Envíos</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Categorías -->
+        <div class="footer-column">
+          <h4>Categorías</h4>
+          <ul>
+            <li><a href="#">Ciencia Ficción</a></li>
+            <li><a href="#">Fantasía</a></li>
+            <li><a href="#">Romance</a></li>
+            <li><a href="#">Misterio</a></li>
+            <li><a href="#">Infantil</a></li>
+            <li><a href="#">Historia</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 4: Redes Sociales -->
+        <div class="footer-column">
+          <h4>Síguenos</h4>
+          <p>Conéctate con nosotros en redes sociales</p>
+          <div class="social-links">
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              rel="noopener"
+              class="social-icon facebook"
+              aria-label="Facebook"
+            >
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a
+              href="https://twitter.com"
+              target="_blank"
+              rel="noopener"
+              class="social-icon twitter"
+              aria-label="Twitter"
+            >
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              rel="noopener"
+              class="social-icon instagram"
+              aria-label="Instagram"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a
+              href="https://youtube.com"
+              target="_blank"
+              rel="noopener"
+              class="social-icon youtube"
+              aria-label="YouTube"
+            >
+              <i class="fab fa-youtube"></i>
+            </a>
+            <a
+              href="https://tiktok.com"
+              target="_blank"
+              rel="noopener"
+              class="social-icon tiktok"
+              aria-label="TikTok"
+            >
+              <i class="fab fa-tiktok"></i>
+            </a>
+            <a
+              href="https://wa.me/50255550123"
+              target="_blank"
+              rel="noopener"
+              class="social-icon whatsapp"
+              aria-label="WhatsApp"
+            >
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-bottom">
+        <p>&copy; 2024 BookVerse - Todos los derechos reservados</p>
+        <div class="footer-bottom-links">
+          <a href="#">Términos y Condiciones</a>
+          <a href="#">Privacidad</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </footer>
+    <script src="../scripts/menuDisplay.js"></script>
+  </body>
+</html>

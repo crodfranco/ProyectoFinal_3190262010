@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookVerse - Tu Librería Online</title>
+    <link rel="stylesheet" href="../css/main.css" />
+    <link rel="stylesheet" href="../css/vision.css" />
+    <link
+      rel="stylesheet"
+      href="../css/tablet.css"
+      media="screen and (min-width: 768px) and (max-width: 1024px)"
+    />
+    <link
+      rel="stylesheet"
+      href="../css/mobile.css"
+      media="screen and (max-width: 767px)"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ==================== HEADER / NAVEGACIÓN ==================== -->
+    <header class="header">
+      <nav class="navbar">
+        <div class="nav-container">
+          <!-- Logo -->
+          <a href="#" class="logo">
+            <i class="fas fa-book-open"></i>
+            <span>BookVerse</span>
+          </a>
+
+          <!-- MENU -->
+          <ul class="nav-menu">
+            <li><a href="../index.html" class="nav-link">Inicio</a></li>
+            <li><a href="./catalogo.html" class="nav-link">Catálogo</a></li>
+            <li>
+              <a href="#nosotros" class="nav-link"
+                >Visión y Misión</a
+              >
+            </li>
+            <li><a href="./about.html" class="nav-link">Acerca de</a></li>
+          </ul>
+
+          <!-- Iconos de usuario y carrito -->
+          <div class="nav-icons">
+            <a href="#" class="icon-link" title="Mi cuenta">
+              <i class="fas fa-user"></i>
+            </a>
+            <a href="#" class="icon-link cart-icon" title="Carrito">
+              <i class="fas fa-shopping-cart"></i>
+              <span class="cart-count">3</span>
+            </a>
+          </div>
+
+          <!-- Botón hamburguesa para móvil -->
+          <button class="hamburger" aria-label="Menú">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <!-- ==================== VISIÓN Y MISIÓN ==================== -->
+      <section id="nosotros" class="about">
+        <div class="section-header">
+          <h2>Nuestra Filosofía</h2>
+          <p>Lo que impulsa a BookVerse cada día</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-card">
+            <div class="about-icon">
+              <i class="fas fa-eye"></i>
+            </div>
+            <h3>Visión</h3>
+            <p>
+              Convertirnos en la librería en línea de referencia en Guatemala,
+              creando una comunidad lectora vibrante donde cada persona
+              encuentre inspiración, conocimiento y entretenimiento a través de
+              los libros.
+            </p>
+          </div>
+          <div class="about-card">
+            <div class="about-icon">
+              <i class="fas fa-bullseye"></i>
+            </div>
+            <h3>Misión</h3>
+            <p>
+              Ofrecer un catálogo diverso y accesible, brindando una experiencia
+              de compra fácil, segura y personalizada que fomente el hábito de
+              la lectura y haga llegar los mejores libros a todos los rincones
+              del país.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Columna 1: Sobre la tienda -->
+        <div class="footer-column">
+          <h3><i class="fas fa-book-open"></i> BookVerse</h3>
+          <p>
+            Tu librería online de confianza. Encuentra los mejores libros al
+            mejor precio con envíos a todo el país.
+          </p>
+          <div class="footer-contact">
+            <p>
+              <i class="fas fa-map-marker-alt"></i> Guatemala City, Guatemala
+            </p>
+            <p><i class="fas fa-phone"></i> +502 5555-0123</p>
+            <p><i class="fas fa-envelope"></i> info@bookverse.com</p>
+          </div>
+        </div>
+
+        <!-- Columna 2: Enlaces rápidos -->
+        <div class="footer-column">
+          <h4>Enlaces Rápidos</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#catalogo">Catálogo</a></li>
+            <li><a href="#categorias">Categorías</a></li>
+            <li><a href="#ofertas">Ofertas</a></li>
+            <li><a href="#">Mi Cuenta</a></li>
+            <li><a href="#">Política de Envíos</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Categorías -->
+        <div class="footer-column">
+          <h4>Categorías</h4>
+          <ul>
+            <li><a href="#">Ciencia Ficción</a></li>
+            <li><a href="#">Fantasía</a></li>
+            <li><a href="#">Romance</a></li>
+            <li><a href="#">Misterio</a></li>
+            <li><a href="#">Infantil</a></li>
+            <li><a href="#">Historia</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 4: Redes Sociales -->
+        <div class="footer-column">
+          <h4>Síguenos</h4>
+          <p>Conéctate con nosotros en redes sociales</p>
+          <div class="social-links">
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              rel="noopener"
+              class="social-icon facebook"
+              aria-label="Facebook"
+            >
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a
+              href="https://twitter.com"
+              target="_blank"
+              rel="noopener"
+              class="social-icon twitter"
+              aria-label="Twitter"
+            >
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              rel="noopener"
+              class="social-icon instagram"
+              aria-label="Instagram"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a
+              href="https://youtube.com"
+              target="_blank"
+              rel="noopener"
+              class="social-icon youtube"
+              aria-label="YouTube"
+            >
+              <i class="fab fa-youtube"></i>
+            </a>
+            <a
+              href="https://tiktok.com"
+              target="_blank"
+              rel="noopener"
+              class="social-icon tiktok"
+              aria-label="TikTok"
+            >
+              <i class="fab fa-tiktok"></i>
+            </a>
+            <a
+              href="https://wa.me/50255550123"
+              target="_blank"
+              rel="noopener"
+              class="social-icon whatsapp"
+              aria-label="WhatsApp"
+            >
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-bottom">
+        <p>&copy; 2024 BookVerse - Todos los derechos reservados</p>
+        <div class="footer-bottom-links">
+          <a href="#">Términos y Condiciones</a>
+          <a href="#">Privacidad</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </footer>
+    <script src="scripts/menuDisplay.js"></script>
+  </body>
+</html>
