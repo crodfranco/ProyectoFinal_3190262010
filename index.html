@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BookVerse - Tu Librería Online</title>
+    <link rel="stylesheet" href="css/main.css" />
+    <link
+      rel="stylesheet"
+      href="css/tablet.css"
+      media="screen and (min-width: 768px) and (max-width: 1024px)"
+    />
+    <link
+      rel="stylesheet"
+      href="css/mobile.css"
+      media="screen and (max-width: 767px)"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- ==================== HEADER / NAVEGACIÓN ==================== -->
+    <header class="header">
+      <nav class="navbar">
+        <div class="nav-container">
+          <!-- Logo -->
+          <a href="#" class="logo">
+            <i class="fas fa-book-open"></i>
+            <span>BookVerse</span>
+          </a>
+
+          <!-- MENU -->
+         <ul class="nav-menu">
+            <li><a href="#inicio" class="nav-link">Inicio</a></li>
+            <li><a href="./pages/catalogo.html" class="nav-link">Catálogo</a></li>
+            <li>
+              <a href="./pages/mision_vision.html" class="nav-link"
+                >Visión y Misión</a
+              >
+            </li>
+            <li><a href="./pages/about.html" class="nav-link">Acerca de</a></li>
+          </ul>
+
+          <!-- Iconos de usuario y carrito -->
+          <div class="nav-icons">
+            <a href="#" class="icon-link" title="Mi cuenta">
+              <i class="fas fa-user"></i>
+            </a>
+            <a href="#" class="icon-link cart-icon" title="Carrito">
+              <i class="fas fa-shopping-cart"></i>
+              <span class="cart-count">3</span>
+            </a>
+          </div>
+
+          <!-- Botón hamburguesa para móvil -->
+          <button class="hamburger" aria-label="Menú">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <main>
+      <section id="inicio" class="hero">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            Descubre tu próxima
+            <span class="highlight">aventura literaria</span>
+          </h1>
+          <p class="hero-subtitle">
+            Miles de libros esperan por ti. Desde clásicos hasta los más
+            recientes bestsellers.
+          </p>
+          <div class="hero-buttons">
+            <a href="#catalogo" class="btn btn-primary">Explorar Catálogo</a>
+            <a href="#ofertas" class="btn btn-secondary">Ver Ofertas</a>
+          </div>
+        </div>
+        <!-- CAMBIO NECESARIO   -->
+        <div class="hero-image">
+          <img
+            src="img/hero-books.png"
+            alt="Libros apilados"
+            onerror="
+              this.style.display = 'none';
+              this.parentElement.innerHTML =
+                '<div class=\'placeholder-image\'><i class=\'fas fa-book\'></i></div>';
+            "
+          />
+        </div>
+      </section>
+
+      <!-- ==================== CATEGORÍAS ==================== -->
+      <section id="categorias" class="categories">
+        <div class="section-header">
+          <h2>Categorías Literarias</h2>
+          <p>Explora nuestros libros por género</p>
+        </div>
+        <div class="categories-grid">
+          <div class="category-card">
+            <i class="fas fa-flask"></i>
+            <h3>Ciencia Ficción</h3>
+            <p>Viaja a mundos imposibles y futuros distópicos</p>
+            <a href="#" class="category-link">Ver más</a>
+          </div>
+
+          <div class="category-card">
+            <i class="fas fa-dragon"></i>
+            <h3>Fantasía</h3>
+            <p>Magia, criaturas míticas y reinos encantados</p>
+            <a href="#" class="category-link">Ver más</a>
+          </div>
+
+          <div class="category-card">
+            <i class="fas fa-heart"></i>
+            <h3>Romance</h3>
+            <p>Historias de amor que robarán tu corazón</p>
+            <a href="#" class="category-link">Ver más</a>
+          </div>
+
+          <div class="category-card">
+            <i class="fas fa-search"></i>
+            <h3>Misterio</h3>
+            <p>Resuelve crímenes y descubre secretos ocultos</p>
+            <a href="#" class="category-link">Ver más</a>
+          </div>
+
+          <div class="category-card">
+            <i class="fas fa-child"></i>
+            <h3>Infantil</h3>
+            <p>Libros mágicos para pequeños lectores</p>
+            <a href="#" class="category-link">Ver más </a>
+          </div>
+
+          <div class="category-card">
+            <i class="fas fa-landmark"></i>
+            <h3>Historia</h3>
+            <p>Viaja al pasado con nuestras obras históricas</p>
+            <a href="#" class="category-link">Ver más </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== CATÁLOGO DESTACADO ==================== -->
+      <section id="catalogo" class="featured-books">
+        <div class="section-header">
+          <h2>Libros Destacados</h2>
+          <p>Los más vendidos esta semana</p>
+        </div>
+        <div class="books-grid">
+          <article class="book-card">
+            <div class="book-badge">Nuevo</div>
+            <div class="book-image">
+              <i class="fas fa-book"></i>
+            </div>
+            <div class="book-info">
+              <h3>El Arte de la Guerra</h3>
+              <p class="book-author">Sun Tzu</p>
+              <div class="book-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star-half-alt"></i>
+                <span>(4.5)</span>
+              </div>
+              <p class="book-price">Q 89.99</p>
+              <button class="btn btn-add-cart">
+                <i class="fas fa-cart-plus"></i> Agregar
+              </button>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-badge offer">-20%</div>
+            <div class="book-image">
+              <i class="fas fa-book"></i>
+            </div>
+            <div class="book-info">
+              <h3>Cien Años de Soledad</h3>
+              <p class="book-author">Gabriel García Márquez</p>
+              <div class="book-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <span>(5.0)</span>
+              </div>
+              <div class="price-container">
+                <p class="book-price old-price">Q 120.00</p>
+                <p class="book-price">Q 96.00</p>
+              </div>
+              <button class="btn btn-add-cart">
+                <i class="fas fa-cart-plus"></i> Agregar
+              </button>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-image">
+              <i class="fas fa-book"></i>
+            </div>
+            <div class="book-info">
+              <h3>1984</h3>
+              <p class="book-author">George Orwell</p>
+              <div class="book-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="far fa-star"></i>
+                <span>(4.0)</span>
+              </div>
+              <p class="book-price">Q 75.00</p>
+              <button class="btn btn-add-cart">
+                <i class="fas fa-cart-plus"></i> Agregar
+              </button>
+            </div>
+          </article>
+
+          <article class="book-card">
+            <div class="book-badge">Bestseller</div>
+            <div class="book-image">
+              <i class="fas fa-book"></i>
+            </div>
+            <div class="book-info">
+              <h3>El Hobbit</h3>
+              <p class="book-author">J.R.R. Tolkien</p>
+              <div class="book-rating">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <span>(5.0)</span>
+              </div>
+              <p class="book-price">Q 110.00</p>
+              <button class="btn btn-add-cart">
+                <i class="fas fa-cart-plus"></i> Agregar
+              </button>
+            </div>
+          </article>
+        </div>
+        <div class="view-more">
+          <a href="#" class="btn btn-outline"
+            >Ver todo el catálogo <i class="fas fa-arrow-right"></i
+          ></a>
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Columna 1: Sobre la tienda -->
+        <div class="footer-column">
+          <h3><i class="fas fa-book-open"></i> BookVerse</h3>
+          <p>
+            Tu librería online de confianza. Encuentra los mejores libros al
+            mejor precio con envíos a todo el país.
+          </p>
+          <div class="footer-contact">
+            <p>
+              <i class="fas fa-map-marker-alt"></i> Guatemala City, Guatemala
+            </p>
+            <p><i class="fas fa-phone"></i> +502 5555-0123</p>
+            <p><i class="fas fa-envelope"></i> info@bookverse.com</p>
+          </div>
+        </div>
+
+        <!-- Columna 2: Enlaces rápidos -->
+        <div class="footer-column">
+          <h4>Enlaces Rápidos</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#catalogo">Catálogo</a></li>
+            <li><a href="#categorias">Categorías</a></li>
+            <li><a href="#ofertas">Ofertas</a></li>
+            <li><a href="#">Mi Cuenta</a></li>
+            <li><a href="#">Política de Envíos</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Categorías -->
+        <div class="footer-column">
+          <h4>Categorías</h4>
+          <ul>
+            <li><a href="#">Ciencia Ficción</a></li>
+            <li><a href="#">Fantasía</a></li>
+            <li><a href="#">Romance</a></li>
+            <li><a href="#">Misterio</a></li>
+            <li><a href="#">Infantil</a></li>
+            <li><a href="#">Historia</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 4: Redes Sociales -->
+        <div class="footer-column">
+          <h4>Síguenos</h4>
+          <p>Conéctate con nosotros en redes sociales</p>
+          <div class="social-links">
+            <a
+              href="https://facebook.com"
+              target="_blank"
+              rel="noopener"
+              class="social-icon facebook"
+              aria-label="Facebook"
+            >
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a
+              href="https://twitter.com"
+              target="_blank"
+              rel="noopener"
+              class="social-icon twitter"
+              aria-label="Twitter"
+            >
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              rel="noopener"
+              class="social-icon instagram"
+              aria-label="Instagram"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a
+              href="https://youtube.com"
+              target="_blank"
+              rel="noopener"
+              class="social-icon youtube"
+              aria-label="YouTube"
+            >
+              <i class="fab fa-youtube"></i>
+            </a>
+            <a
+              href="https://tiktok.com"
+              target="_blank"
+              rel="noopener"
+              class="social-icon tiktok"
+              aria-label="TikTok"
+            >
+              <i class="fab fa-tiktok"></i>
+            </a>
+            <a
+              href="https://wa.me/50255550123"
+              target="_blank"
+              rel="noopener"
+              class="social-icon whatsapp"
+              aria-label="WhatsApp"
+            >
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-bottom">
+        <p>&copy; 2024 BookVerse - Todos los derechos reservados</p>
+        <div class="footer-bottom-links">
+          <a href="#">Términos y Condiciones</a>
+          <a href="#">Privacidad</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </footer>
+    <script src="scripts/menuDisplay.js"></script>
+  </body>
+</html>
